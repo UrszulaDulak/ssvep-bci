@@ -13,7 +13,7 @@ Na ekranie migają cztery ikony chwytów protezy: **fist**, **open**, **pinch** 
 4. **Decyzja:** głos liczy się, gdy przewaga zwycięzcy nad drugim wynikiem wynosi co najmniej 0,05; decyzja zapada,
    gdy ten sam chwyt wygra w 2 z 3 ostatnich kroków.
 5. **Zmiana chwytu:** gdy decyzja zmieni się na inny chwyt, nowy chwyt jest ogłaszany głosowo. Brak decyzji nie zmienia chwytu: utrzymywany jest ostatni.
-   Opcjonalnie można wymagać, żeby nowa decyzja utrzymała się przez określony czas, poprzez zmianę `POTWIERDZENIE_S` w `config.py`
+   Opcjonalnie można wymagać, żeby nowa decyzja utrzymała się przez określony czas przed ogłoszeniem, poprzez zmianę `POTWIERDZENIE_S` w `config.py`
    (domyślnie 0 s).
 
 Pierwsza nazwa chwytu pada zwykle ok. 3 s po przeniesieniu wzroku (mediana opóźnienia). 
