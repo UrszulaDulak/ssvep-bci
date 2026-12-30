@@ -20,13 +20,13 @@ Pierwsza nazwa chwytu pada zwykle ok. 3 s po przeniesieniu wzroku (mediana opó�
 
 ## Instalacja
 Wymagany **Python 3.10**. W środowisku conda
-([Miniconda](https://docs.conda.io/en/latest/miniconda.html)):
+([Miniconda](https://docs.conda.io/en/latest/miniconda.html)) (Windows: Anaconda Prompt):
 
     conda create -n ssvep python=3.10
     conda activate ssvep
     pip install git+https://github.com/UrszulaDulak/ssvep-bci.git
 
-Środowisko przystosowane jest do pracy na macOS, Windows i Linuxie. Testowano na macOS.
+Środowisko przystosowane jest do pracy na macOS, Windows i Linuxie. 
 
 ## Wymagania sprzętowe
 - OpenBCI Cyton z elektrodami na Oz, O2 i O1 (dolne piny 'N2P', 'N4P', 'N5P'). Elektrodę odniesienia umieścić na płatku ucha i podłączyć do pinu 'SRB', elektrodę uziemiającą umieścić w punkcie AF3 i podłączyć do pinu 'BIAS'. Inne podłączenie: zmień `KANALY` w `config.py`.
