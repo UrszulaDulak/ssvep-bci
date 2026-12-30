@@ -32,7 +32,7 @@ Wymagany **Python 3.10**. W środowisku conda
 - OpenBCI Cyton z elektrodami na Oz, O2 i O1 (kanały 2, 4, 5; inne podłączenie: zmień `KANALY` w `config.py`),
   elektroda odniesienia na płatku ucha, uziemienie na AF3.
 - monitor 60 Hz (częstotliwości migania to 60 / liczba klatek; PsychoPy sprawdza odświeżanie przy starcie). Przy innej częstotliwości odświeżania program wyświetli ostrzeżenie, a ikony będą migać z innymi częstotliwościami.
-  Należy wtedy dostosować liczbę klatek w~pliku \texttt{flickers\_rt.py} oraz wartości częstotliwości referencyjnych w~pliku \texttt{config.py}.
+  Należy wtedy dostosować liczbę klatek w pliku \texttt{flickers\_rt.py} oraz wartości częstotliwości referencyjnych w pliku \texttt{config.py}.
 
 ## Uruchomienie
 Jedno polecenie uruchamia dekoder i interfejs:
