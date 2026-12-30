@@ -100,8 +100,7 @@ sterowania bioniczną protezą kończyny górnej*, projekt inżynierski, AGH Kra
   kod: https://github.com/venthur/pyff
 - Dokumentacja modułu `socket` w Pythonie: https://docs.python.org/3/library/socket.html
 
-**Biblioteki:** BrainFlow (https://brainflow.org), PsychoPy (J. Peirce i in., „PsychoPy2: Experiments in behavior
-made easy”, Behavior Research Methods 51, 2019, s. 195–203), NumPy, SciPy.
+**Biblioteki:** BrainFlow (https://brainflow.org), PsychoPy, NumPy, SciPy.
 
 ## Wykorzystanie narzędzi AI
 Przy tworzeniu, porządkowaniu i debugowaniu kodu oraz dokumentacji korzystano z asystenta AI Claude (Anthropic).
