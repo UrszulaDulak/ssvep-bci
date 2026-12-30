@@ -55,10 +55,10 @@ Windows: `C:\Users\<nazwa>\ssvep_rt_dane`):
 - Przy pierwszym uruchomieniu zapora systemu może zapytać o dostęp do sieci: programy komunikują się lokalnie przez UDP.
 
 ## Wymagania sprzętowe
-- monitor 60 Hz (częstotliwości migania to 60 / liczba klatek; program sprawdza odświeżanie przy starcie i na końcu
-  wypisuje liczbę zgubionych klatek). Przy innej częstotliwości odświeżania program wyświetli ostrzeżenie, a ikony będą migać z innymi częstotliwościami.
 - OpenBCI Cyton z elektrodami na Oz, O2 i O1 (kanały 2, 4, 5; inne podłączenie: zmień `KANALY` w `config.py`),
   elektroda odniesienia na płatku ucha, uziemienie na AF3.
+- monitor 60 Hz (częstotliwości migania to 60 / liczba klatek; PsychoPy sprawdza odświeżanie przy starcie). Przy innej częstotliwości odświeżania program wyświetli ostrzeżenie, a ikony będą migać z innymi częstotliwościami.
+  Należy wtedy dostosować liczbę klatek w~pliku \texttt{flickers\_rt.py} oraz wartości częstotliwości referencyjnych w~pliku \texttt{config.py}.
 
 ## Pliki
 | Plik | Zawartość |
