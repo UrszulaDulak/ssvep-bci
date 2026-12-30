@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ssvep-rt"
+version = "1.0.0"
+description = "Detekcja SSVEP w czasie rzeczywistym (OpenBCI Cyton) do sterowania protezą ręki"
+readme = "README.md"
+requires-python = ">=3.10,<3.11"
+authors = [{ name = "Urszula Dulak" }]
+dependencies = [
+    "numpy<2",
+    "scipy==1.11.4",
+    "brainflow",
+    "psychopy",
+    "setuptools<70",
+    "opencv-python<4.11",
+    "pyttsx3; sys_platform != 'darwin'",
+]
+
+[project.scripts]
+ssvep = "ssvep_rt.start:main"
+ssvep-decoder = "ssvep_rt.realtime_decoder:main"
+ssvep-flickers = "ssvep_rt.flickers_rt:main"
+
+[tool.setuptools]
+packages = ["ssvep_rt"]
+
+[tool.setuptools.package-data]
+ssvep_rt = ["ikony/*.png"]

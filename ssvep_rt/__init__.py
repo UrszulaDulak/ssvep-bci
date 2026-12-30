@@ -1,0 +1,1 @@
+# Pakiet ssvep_rt: detekcja SSVEP w czasie rzeczywistym (OpenBCI Cyton).

@@ -1,0 +1,13 @@
+# pliki tymczasowe Pythona
+__pycache__/
+*.egg-info/
+build/
+dist/
+
+# macOS
+.DS_Store
+
+# dane z badań / dane osobowe badanych
+sesje/
+dzwieki/
+*.csv

@@ -1,0 +1,5 @@
+sesje/
+dzwieki/
+__pycache__/
+*.pyc
+.DS_Store
