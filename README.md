@@ -7,7 +7,7 @@ Na ekranie migają cztery ikony chwytów protezy: **fist**, **open**, **pinch** 
 7,5; 8,57; 10 i 12 Hz. Użytkownik patrzy na dowolną z nich, a dekoder na podstawie potencjałów SSVEP w sygnale EEG rozpoznaje docelową klasę. Gdy wybrany chwyt się zmieni, program wypowiada na głos jego nazwę.
 
 ## Działanie dekodera
-1. **Pomiar:** Cyton, 3 elektrody potyliczne (kanał 2 = Oz, 4 = O2, 5 = O1), 250 Hz.
+1. **Pomiar:** OpenBCI Cyton Board, 3 elektrody potyliczne (O1, Oz, O2), 250 Hz.
 2. **Przetwarzanie:** okno 3 s przesuwane co 0,5 s; usunięcie składowej stałej, filtr sieciowy 50 Hz, filtr pasmowy 5–35 Hz.
 3. **Klasyfikator:** CCA (analiza korelacji kanonicznej) trzech kanałów z sinusami i cosinusami częstotliwości każdej ikony, z uwzględnieniem częstotliwości f i 2f; wygrywa chwyt o najwyższej korelacji.
 4. **Decyzja:** głos liczy się, gdy przewaga zwycięzcy nad drugim wynikiem wynosi co najmniej 0,05; decyzja zapada,
@@ -16,7 +16,7 @@ Na ekranie migają cztery ikony chwytów protezy: **fist**, **open**, **pinch** 
    Opcjonalnie można wymagać, żeby nowa decyzja utrzymała się przez określony czas, poprzez zmianę `POTWIERDZENIE_S` w `config.py`
    (domyślnie 0 s).
 
-Pierwsza nazwa chwytu pada zwykle ok. 3–4 s po przeniesieniu wzroku. 
+Pierwsza nazwa chwytu pada zwykle ok. 3 s po przeniesieniu wzroku (mediana opóźnienia). 
 
 ## Instalacja
 Wymagany **Python 3.10**. W środowisku conda
