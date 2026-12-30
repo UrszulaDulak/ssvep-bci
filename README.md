@@ -12,7 +12,7 @@ Na ekranie migają cztery ikony chwytów protezy: **fist**, **open**, **pinch** 
 3. **Klasyfikator:** CCA (analiza korelacji kanonicznej) trzech kanałów z sinusami i cosinusami częstotliwości każdej ikony, z uwzględnieniem częstotliwości f i 2f; wygrywa chwyt o najwyższej korelacji.
 4. **Decyzja:** głos liczy się, gdy przewaga zwycięzcy nad drugim wynikiem wynosi co najmniej 0,05; decyzja zapada,
    gdy ten sam chwyt wygra w 2 z 3 ostatnich kroków.
-5. **Zmiana chwytu:** gdy decyzja zmieni się na inny chwyt, nowy chwyt jest ogłaszany głosem. Brak decyzji nie zmienia chwytu: utrzymywany jest ostatni.
+5. **Zmiana chwytu:** gdy decyzja zmieni się na inny chwyt, nowy chwyt jest ogłaszany głosowo. Brak decyzji nie zmienia chwytu: utrzymywany jest ostatni.
    Opcjonalnie można wymagać, żeby nowa decyzja utrzymała się przez określony czas, poprzez zmianę `POTWIERDZENIE_S` w `config.py`
    (domyślnie 0 s).
 
