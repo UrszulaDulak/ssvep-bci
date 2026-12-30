@@ -47,8 +47,7 @@ W folderze użytkownika, w `ssvep_rt_dane/` (macOS: `/Users/<nazwa>/ssvep_rt_dan
 Windows: `C:\Users\<nazwa>\ssvep_rt_dane`):
 - `sesje/sesja_*.csv`: surowe EEG z markerami (format BrainFlow),
 - `sesje/decyzje_*.csv`: wyniki CCA i decyzja dla każdego okna,
-- `dzwieki/`: nagrania nazw chwytów, tworzone przy pierwszym uruchomieniu (głos angielski: na macOS polecenie `say`,
-  na Windows `pyttsx3`). 
+- `dzwieki/`: nagrania nazw chwytów, tworzone przy pierwszym uruchomieniu. 
 
 ## Uwagi dla Windows
 - Przed uruchomieniem programu z podpiętą płytką Cyton należy sprawdzić port w Menedżerze urządzeń.
