@@ -74,10 +74,7 @@ Windows: `C:\Users\<nazwa>\ssvep_rt_dane`):
 | `ssvep_rt/udp_link.py` | komunikacja między dekoderem a interfejsem |
 | `ssvep_rt/ikony/` | ikony chwytów |
 
-## Markery w nagraniu
-21–24: start migania; 31–34: stop migania; 41–44: ogłoszony chwyt (fist, open, pinch, point).
-
-## Praca nad kodem
+## Edycja kodu
 Po pobraniu repozytorium (`git clone`) zainstaluj w trybie edycji:
 
     pip install -e .
