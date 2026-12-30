@@ -51,7 +51,7 @@ Windows: `C:\Users\<nazwa>\ssvep_rt_dane`):
   na Windows `pyttsx3`). 
 
 ## Uwagi dla Windows
-- Sterownik do klucza USB Cytona zwykle instaluje się automatycznie; przed uruchomieniem należy sprawdzić port w Menedżerze urządzeń.
+- Przed uruchomieniem programu z podpiętą płytką Cyton należy sprawdzić port w Menedżerze urządzeń.
 - OpenBCI zaleca zmniejszenie *latency timer* sterownika FTDI z 16 ms do 1 ms (Menedżer urządzeń → port COM →
  Właściwości → Ustawienia portu → Zaawansowane).
 - Przy pierwszym uruchomieniu zapora systemu może zapytać o dostęp do sieci: programy komunikują się lokalnie przez UDP.
