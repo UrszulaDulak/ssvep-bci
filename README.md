@@ -108,9 +108,6 @@ sterowania bioniczną protezą kończyny górnej*, projekt inżynierski, AGH Kra
 **Biblioteki:** BrainFlow (https://brainflow.org), PsychoPy (J. Peirce i in., „PsychoPy2: Experiments in behavior
 made easy”, Behavior Research Methods 51, 2019, s. 195–203), NumPy, SciPy.
 
-## Licencja
-MIT (plik `LICENSE`). Fragmenty zaadaptowane z projektu MindAid: licencja MIT, patrz `licencje/`.
-
 ## Wykorzystanie narzędzi AI
 Przy tworzeniu, porządkowaniu i debugowaniu kodu oraz dokumentacji korzystano z asystenta AI Claude (Anthropic).
 Kod został przetestowany i zweryfikowany przez autorkę.
