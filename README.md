@@ -90,7 +90,8 @@ sterowania bioniczną protezą kończyny górnej*, projekt inżynierski, AGH Kra
 - C. Areses Sánchez, *MindAid – SSVEP Assistive BCI*, https://github.com/CarmenEngBio/mindaid-ssvep-bci. 
   Struktura modułów `config.py`, `eegsource.py` i `processing.py` oraz sposób filtracji i generowania sygnałów
   odniesienia zostały zaadaptowane z tego projektu. Licencja MIT, Copyright (c) 2026 Carmen Areses Sánchez;
-  pełny tekst licencji: `licencje/mindaid-ssvep-bci-LICENSE.txt`.
+  pełny tekst licencji: `licencje/mindaid-ssvep-bci-LICENSE.txt`;
+- Ikony gestów: `[licencje/mindaid-ssvep-bci-LICENSE.txt](https://icons8.com/icons/set/hand-gestures-fist--static--yellow)`.
 
 **Materiały pomocnicze:**
 - Komunikacja przez UDP między dekoderem a interfejsem bodźców wzorowana na architekturze frameworka Pyff:
