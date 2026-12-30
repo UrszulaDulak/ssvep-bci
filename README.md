@@ -34,13 +34,12 @@ Jedno polecenie uruchamia dekoder i interfejs:
     ssvep --port /dev/cu.usbserial-XXXX     # macOS
     ssvep --port COM5                       # Windows (numer portu: Menedżer urządzeń → Porty COM)
 
-W oknie interfejsu: **SPACJA** włącza/wyłącza miganie, **ESC** kończy pracę (dekoder zapisuje wtedy sesję i kończy
-się sam).
+W oknie interfejsu: **SPACJA** włącza/wyłącza miganie, **ESC** kończy pracę (dekoder zapisuje sesję).
 
 **Test bez podłączonej płytki:**
+- `ssvep --synthetic` używa sztucznej płytki BrainFlow: służy do sprawdzenia, czy program działa.
 - `ssvep --replay ścieżka/do/sesja_XXXX_XXXX.csv` odtwarza zapisaną sesję w tempie odpowiadającym czasowi rzeczywistemu. 
   Markery start / stop migania brane są z pliku csv.
-- `ssvep --synthetic` używa sztucznej płytki BrainFlow: służy do sprawdzenia, czy program działa.
 
 ## Zapis danych
 W folderze użytkownika, w `ssvep_rt_dane/` (macOS: `/Users/<nazwa>/ssvep_rt_dane`,
