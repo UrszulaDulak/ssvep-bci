@@ -4,7 +4,7 @@ Projekt inżynierski: *Detekcja SSVEP w sygnałach EEG w czasie rzeczywistym w k
 protezą kończyny górnej*, Urszula Dulak, AGH Kraków, 2027.
 
 Na ekranie migają cztery ikony chwytów protezy: **fist**, **open**, **pinch** i **point**, z częstotliwościami odpowiednio
-7,5; 8,57; 10 i 12 Hz. Użytkownik patrzy na dowolną z nich, a dekoder na podstawie potencjałów SSVEP w sygnale EEG rozpoznaje, na którą ikonę patrzy. Gdy wybrany chwyt się zmieni, program wypowiada na głos jego nazwę.
+7,5; 8,57; 10 i 12 Hz. Użytkownik patrzy na dowolną z nich, a dekoder na podstawie potencjałów SSVEP w sygnale EEG rozpoznaje docelową klasę. Gdy wybrany chwyt się zmieni, program wypowiada na głos jego nazwę.
 
 ## Działanie dekodera
 1. **Pomiar:** Cyton, 3 elektrody potyliczne (kanał 2 = Oz, 4 = O2, 5 = O1), 250 Hz.
