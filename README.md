@@ -29,7 +29,7 @@ Wymagany **Python 3.10**. W środowisku conda
 Środowisko przystosowane jest do pracy na macOS, Windows i Linuxie. 
 
 ## Wymagania sprzętowe
-- OpenBCI Cyton z elektrodami na Oz, O2 i O1 (dolne piny 'N2P', 'N4P', 'N5P'). Elektrodę odniesienia umieścić na płatku ucha i podłączyć do pinu 'SRB', elektrodę uziemiającą umieścić w punkcie AF3 i podłączyć do pinu 'BIAS'. Inne podłączenie: zmień `KANALY` w `config.py`.
+- OpenBCI Cyton z elektrodami na Oz, O2 i O1 (dolne piny 'N2P', 'N4P', 'N5P'). Elektrodę odniesienia umieścić na płatku ucha i podłączyć do pinu 'SRB', elektrodę uziemiającą umieścić w punkcie F3 i podłączyć do pinu 'BIAS'. Inne podłączenie: zmień `KANALY` w `config.py`.
 - monitor 60 Hz (częstotliwości migania to 60 / liczba klatek; PsychoPy sprawdza odświeżanie przy starcie). Przy innej częstotliwości odświeżania program wyświetli ostrzeżenie, a ikony będą migać z innymi częstotliwościami.
   Należy wtedy dostosować liczbę klatek w pliku `flickers_rt.py` oraz wartości częstotliwości referencyjnych w pliku `config.py`.
 
