@@ -48,7 +48,7 @@ Windows: `C:\Users\<nazwa>\ssvep_rt_dane`):
 - `sesje/sesja_*.csv`: surowe EEG z markerami (format BrainFlow),
 - `sesje/decyzje_*.csv`: wyniki CCA i decyzja dla każdego okna,
 - `dzwieki/`: nagrania nazw chwytów, tworzone przy pierwszym uruchomieniu (głos angielski: na macOS polecenie `say`,
-  na Windows `pyttsx3`). Żeby zmienić głos, ustaw `GLOS` w `config.py` i usuń folder `dzwieki/`.
+  na Windows `pyttsx3`). 
 
 ## Uwagi dla Windows
 - Sterownik do klucza USB Cytona zwykle instaluje się automatycznie; przed uruchomieniem należy sprawdzić port w Menedżerze urządzeń.
